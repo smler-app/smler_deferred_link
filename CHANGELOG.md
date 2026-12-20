@@ -1,3 +1,8 @@
+## 1.3.4
+
+- README: how to create the link the plugin reads, with links to the Smler docs.
+- `documentation` in pubspec points to the Flutter docs.
+
 ## 1.3.3
 - **README**
   - Shows the import line after the install step

@@ -8,6 +8,21 @@ A powerful yet lightweight Flutter plugin for deferred deep linking built for re
 It helps you extract referral information and deep link parameters on both Android and iOS without
 heavy attribution SDKs.
 
+## 🔗 Create the link this plugin reads
+
+The plugin reads a link inside your app. [Smler](https://app.smler.io/deferred-deep-linking) makes that link and
+hosts the web side of it, so you do not have to build a redirect page:
+
+1. [Create a free Smler account](https://app.smler.io/account/auth/register?utm_source=pub.dev&utm_medium=listing&utm_campaign=listing-flutter), no card needed.
+2. Claim a domain and add your iOS and Android app details. Smler hosts the AASA and `assetlinks.json` files.
+3. Create a link to the screen you want to open, then install this plugin.
+
+Using a coding agent? On the Deferred Link page in Smler, press **Copy agent prompt** and paste it into your agent.
+
+Docs: [Flutter setup](https://app.smler.io/docs/deep-links/flutter/overview) ·
+[Deferred deep links](https://app.smler.io/docs/deep-links/deferred-deep-links) ·
+[Deep link tester](https://app.smler.io/tools/deep-link-tester)
+
 ## 📌 What Is Deferred Deep Linking?
 
 Deferred deep linking allows your user to install your app after clicking a link, and still land on
@@ -71,7 +86,8 @@ This ensures deferred linking works reliably, even under Private Relay.
 
 ## Backend Support (Important)
 
-You must handle one small backend/website step:  
+Smler links already do this step for you ([create one free](https://app.smler.io/account/auth/register?utm_source=pub.dev&utm_medium=listing&utm_campaign=listing-flutter)).
+If you use your own page instead, you must handle one small backend/website step:  
 When a user clicks the deep link, the web page should redirect them to:
 
 **Android**
@@ -182,7 +198,7 @@ Add:
 
 ```yaml
 dependencies:
-  smler_deferred_link: ^1.3.3
+  smler_deferred_link: ^1.3.4
 ```
 
 Then import it wherever you use it:
